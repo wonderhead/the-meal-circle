@@ -1,0 +1,117 @@
+.auth-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(35, 25, 19, 0.5);
+  backdrop-filter: blur(3px);
+}
+
+.auth-modal-card {
+  width: min(500px, 100%);
+  border-radius: 24px;
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-strong);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.auth-modal-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+}
+
+.auth-modal-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface-strong);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.auth-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-modal-label {
+  color: var(--color-muted);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+.auth-modal-input {
+  border-radius: 12px;
+  border: 1px solid var(--color-border-soft);
+  background: var(--color-surface-strong);
+  padding: 11px 12px;
+}
+
+.auth-modal-submit {
+  margin-top: 6px;
+  border-radius: 999px;
+  background: linear-gradient(140deg, #2f2119, #3b2a21);
+  color: #fff9f3;
+  padding: 11px 16px;
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.auth-modal-error {
+  margin: 0;
+  color: var(--color-warning);
+  font-weight: 700;
+}
+
+.auth-modal-switch-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.auth-modal-switch-text {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.auth-modal-switch-button {
+  color: var(--color-accent-strong);
+  font-weight: 700;
+}
+
+.auth-modal-clerk-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.auth-modal-loading {
+  margin: 0;
+  color: var(--color-muted);
+}

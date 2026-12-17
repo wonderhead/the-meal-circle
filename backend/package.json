@@ -1,0 +1,36 @@
+{
+  "name": "health-app-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "test": "vitest run --config vitest.config.ts",
+    "start": "node dist/index.js",
+    "seed": "tsx scripts/seed.ts",
+    "migrate:recipes": "tsx scripts/backfillRecipeMetadata.ts",
+    "migrate:method-blocks": "tsx scripts/backfillRecipeMethodBlocks.ts",
+    "migrate:auth-provider": "tsx scripts/backfillAuthProvider.ts",
+    "migrate:clerk": "tsx scripts/migrateLegacyUsersToClerk.ts",
+    "ping": "tsx scripts/ping.ts",
+    "import:fdc-foundation": "tsx scripts/importFdcFoundation.ts",
+    "import:fdc-expanded": "tsx scripts/importFdcExpanded.ts",
+    "import:recipes": "tsx scripts/importRecipes.ts"
+  },
+  "dependencies": {
+    "@clerk/backend": "^2.32.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "mongodb": "^6.5.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.15",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.6",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "vitest": "^2.1.8"
+  }
+}

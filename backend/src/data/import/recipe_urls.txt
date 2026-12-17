@@ -1,0 +1,11 @@
+# Add one URL per line.
+# You can provide either:
+# 1) direct recipe page URLs, or
+# 2) site-level URLs (homepages/category pages); the importer will discover recipe pages via robots/sitemaps/limited crawl.
+#
+# Examples:
+# https://example.com
+# https://example.com/recipes
+# https://example.com/recipes/quick-chickpea-curry
+https://www.cookwell.com/
+https://nutrient-matters.com/

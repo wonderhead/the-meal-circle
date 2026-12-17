@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*
+!.env.example
+!backend/.env.example
+.DS_Store
+*.tsbuildinfo
+data/fdc/
+backend/src/data/fdc/
+
+backend/tmp/
+.vercel/
+*.pem
+*.key

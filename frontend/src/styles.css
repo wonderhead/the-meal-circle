@@ -1,0 +1,9 @@
+@import "./styles/tokens.css";
+@import "./styles/base.css";
+@import "./styles/topBar.css";
+@import "./styles/home.css";
+@import "./styles/recipeDetail.css";
+@import "./styles/mealPlans.css";
+@import "./styles/community.css";
+@import "./styles/authModal.css";
+@import "./styles/addRecipe.css";
