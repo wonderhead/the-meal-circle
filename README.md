@@ -2,6 +2,10 @@
 
 A recipe and meal planning app built with React, Vite, Express, TypeScript, and MongoDB. Browse recipes, build weekly plans, turn them into grocery lists, and share ratings and comments. The nutrition tools use USDA FoodData Central ingredient data.
 
+> **About the commit history**
+>
+> I published the app as a single snapshot commit to share the source code while keeping the deployment configuration private. The live app is still deployed from the original private repository, which contains the full development history.
+
 ## Run locally
 
 Use Node.js 22 or 24, npm, and a local MongoDB instance. Run commands from the project root.
